@@ -1,5 +1,15 @@
 # Changelog
 
+## V2.5.0 - 2026-12-11
+
+- Updated the bundled runtime to address a security vulnerability.
+- Added light and dark themes, clearer interface status and an operating mode selector on every page.
+- Added bulk deletion to setup pages and improved state and level displays.
+- Improved recovery after reconnecting the C-Bus Port and made unavailable status and failed changes clearer.
+- New installations now start in Control mode. Existing mode selections are preserved.
+- Added timestamps to app log messages.
+- Improved consistency when reading MQTT commands that use regional number formats.
+
 ## V2.4.0 - 2026-11-26
 
 - Added C-Bus Bridges setup, connection status and configuration import/export. Tether Control can now receive Lighting, Measurement and Trigger Control messages across enabled bridges and recover lighting levels from remote networks.
